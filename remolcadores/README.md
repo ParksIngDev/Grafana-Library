@@ -18,3 +18,14 @@ Taguato (MMSI 755129000). Imagen publicada en MarineTraffic, fotografía acredit
 | [Aguilucho](./cargil/aguilucho.webp) | [WebP directo](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/remolcadores/cargil/aguilucho.webp) |
 | [Aguara](./cargil/aguara.webp) | [WebP directo](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/remolcadores/cargil/aguara.webp) |
 | [Puma](./cargil/puma.webp) | [WebP directo](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/remolcadores/cargil/puma.webp) |
+
+## Rock Tree
+
+[Galería de remolcadores](./rocktree/) · [Logo para Grafana](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/logos/rocktree.jpg)
+
+| Remolcador | Imagen para Grafana |
+|---|---|
+| [Cap. Bilbo](./rocktree/cap-bilbo.webp) | [WebP directo](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/remolcadores/rocktree/cap-bilbo.webp) |
+| [Cavalier I](./rocktree/cavalier-i.webp) | [WebP directo](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/remolcadores/rocktree/cavalier-i.webp) |
+| [Cavalier XI](./rocktree/cavalier-xi.webp) | [WebP directo](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/remolcadores/rocktree/cavalier-xi.webp) |
+| [Cavalier XV](./rocktree/cavalier-xv.webp) | [WebP directo](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/remolcadores/rocktree/cavalier-xv.webp) |

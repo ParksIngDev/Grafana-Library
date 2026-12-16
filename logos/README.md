@@ -21,7 +21,7 @@ Para usar un logo en un panel, abrí su archivo en GitHub y copiá la URL de la 
 | LPG | <img src="./lpg.jpg" width="110" alt="LPG"> | [lpg.jpg](./lpg.jpg) | [JPG directo](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/logos/lpg.jpg) | Archivo aportado |
 | NAVEMAR SA | <img src="./navemar-sa.jpg" width="110" alt="NAVEMAR SA"> | [navemar-sa.jpg](./navemar-sa.jpg) | [JPG directo](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/logos/navemar-sa.jpg) | Archivo aportado |
 | P&O MARITIME | <img src="./p-o-maritime.jpg" width="110" alt="P&O MARITIME"> | [p-o-maritime.jpg](./p-o-maritime.jpg) | [JPG directo](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/logos/p-o-maritime.jpg) | Archivo aportado |
-| ROCKTREE (UABL) | <img src="./rocktree-uabl.jpg" width="110" alt="ROCKTREE (UABL)"> | [rocktree-uabl.jpg](./rocktree-uabl.jpg) | [JPG directo](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/logos/rocktree-uabl.jpg) | Archivo aportado |
+| Rock Tree | <img src="./rocktree.jpg" width="110" alt="Rock Tree"> | [rocktree.jpg](./rocktree.jpg) | [JPG directo](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/logos/rocktree.jpg) | Archivo aportado |
 | TRANSMAR | <img src="./transmar.jpg" width="110" alt="TRANSMAR"> | [transmar.jpg](./transmar.jpg) | [JPG directo](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/logos/transmar.jpg) | Archivo aportado |
 
 Cada marca pertenece a su respectivo titular.
