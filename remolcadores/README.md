@@ -38,3 +38,15 @@ Taguato (MMSI 755129000). Imagen publicada en MarineTraffic, fotografía acredit
 | [Chaco X](./rocktree/chaco-x.webp) | [WebP directo](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/remolcadores/rocktree/chaco-x.webp) |
 | [Itapúa](./rocktree/itapua.webp) | [WebP directo](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/remolcadores/rocktree/itapua.webp) |
 | [San Martín](./rocktree/san-martin.webp) | [WebP directo](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/remolcadores/rocktree/san-martin.webp) |
+
+## Navemar
+
+[Galería y fuentes](./navemar/) · [Fondo del resumen](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/remolcadores/navemar/fondo-resumen-nv.png)
+
+| Remolcador | Imagen para Grafana |
+|---|---|
+| [Ava Payagua](./navemar/ava-payagua.webp) | [WebP directo](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/remolcadores/navemar/ava-payagua.webp) |
+| [Belén B](./navemar/belen-b.jpg) | [JPG directo](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/remolcadores/navemar/belen-b.jpg) |
+| [Carmen S](./navemar/carmen-s.jpg) | [JPG directo](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/remolcadores/navemar/carmen-s.jpg) |
+| [Clara B](./navemar/clara-b.jpg) | [JPG directo](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/remolcadores/navemar/clara-b.jpg) |
+| [Raúl D](./navemar/raul-d.jpg) | [JPG directo](https://raw.githubusercontent.com/ParksIngDev/Grafana-Library/main/remolcadores/navemar/raul-d.jpg) |
